@@ -653,7 +653,8 @@ These points override sections 6.1, 6.2, 7.2 and the profit-gate description in
   collapsed.
 - **Product photos:** file input now reads and downscales the image, shows a
   preview and saves it with the product. Products without an uploaded photo use
-  `default_image.png` with the name `default_image`.
+  `default_image.png` with the name `default_image`. For now product thumbnails
+  keep showing their emojis as in the original design.
 - **Product VAT:** new products default to `0`; the VAT field accepts custom
   values via a datalist-based input.
 - **Intake positions:** product picker is searchable, with a category filter and

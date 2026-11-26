@@ -58,14 +58,8 @@ function pageBody(content) {
 }
 
 function productThumb(item, cls) {
-  const classes = ['thumb', cls || ''].filter(Boolean).join(' ');
   const emoji = item && item.emoji ? item.emoji : '\u{1F4E6}';
-  if (item && item.photo) {
-    return '<span class="' + classes + '" aria-hidden="true">' +
-      '<img class="thumb-img" src="' + esc(item.photo) + '" alt="">' +
-      '<span class="thumb-emoji" style="display:none">' + emoji + '</span></span>';
-  }
-  return '<span class="' + classes + '" aria-hidden="true">' + emoji + '</span>';
+  return '<span class="thumb ' + (cls || '') + '" aria-hidden="true">' + emoji + '</span>';
 }
 
 function barcodeHtml(code) {

@@ -66,6 +66,7 @@ constructor has been restored, including draggable template fields.
   product cards can print standard or template-based tags linked to scales.
 - Working product photo upload (preview + saved to the product). Products
   without an uploaded photo use `default_image.png` (named `default_image`).
+  Product thumbnails currently display emojis as before.
 - New product VAT defaults to 0; any custom value can be typed.
 - Document filters are always visible; document-type labels are left aligned.
 - Intake positions: searchable product picker with category filter, step +1 for

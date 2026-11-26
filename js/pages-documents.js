@@ -206,7 +206,8 @@ function receiptPositionRowHtml() {
       '<button class="btn-icon btn-xs" type="button" data-action="rc-qty-step" data-step="-1" title="Уменьшить">−</button>' +
       '<input class="input rc-qty" type="number" min="1" step="1" value="1">' +
       '<button class="btn-icon btn-xs" type="button" data-action="rc-qty-step" data-step="1" title="Увеличить">+</button>' +
-    '</div><span class="rc-unit text-small text-muted">шт</span></td>' +
+      '<span class="rc-unit text-small text-muted">шт</span>' +
+    '</div></td>' +
     '<td><input class="input rc-price" type="number" min="0" step="1" value="0"></td>' +
     '<td class="num rc-sum">0,00 \u20BD</td>' +
     '<td><button class="kebab" type="button" data-action="remove-receipt-position" title="Удалить">' + icon('trash') + '</button></td></tr>';

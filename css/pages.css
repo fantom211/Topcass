@@ -197,11 +197,11 @@
 .receipt-toolbar .select { width: 200px; }
 .rc-product-cell { position: relative; }
 .rc-product-search { width: 100%; }
-.rc-qty-control { display: flex; align-items: center; gap: 4px; }
-.rc-qty-control .input { width: 78px; text-align: right; }
-.btn-icon.btn-xs { width: 26px; height: 26px; min-width: 26px; }
+.rc-qty-control { display: flex; align-items: center; justify-content: flex-end; gap: 4px; }
+.rc-qty-control .input { width: 52px; height: 34px; padding: 0 6px; text-align: right; }
+.btn-icon.btn-xs { width: 28px; height: 34px; min-width: 28px; }
 .btn-icon.btn-xs .icon { width: 14px; height: 14px; }
-.rc-unit { display: block; margin-top: 2px; }
+.rc-unit { display: inline-block; min-width: 18px; text-align: left; font-size: 11px; }
 .rc-suggestions { position: absolute; left: 0; right: 0; top: calc(100% + 2px); z-index: 20; max-height: 260px; overflow-y: auto; background: #fff; border: 1px solid var(--border); border-radius: 4px; box-shadow: 0 8px 24px rgba(0, 0, 0, .12); }
 .rc-suggestion { display: flex; flex-direction: column; align-items: flex-start; gap: 2px; width: 100%; padding: 8px 12px; border: 0; border-bottom: 1px solid #eef0f2; background: #fff; text-align: left; cursor: pointer; }
 .rc-suggestion:last-child { border-bottom: 0; }
